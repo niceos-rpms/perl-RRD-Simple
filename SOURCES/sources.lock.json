@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "RRD-Simple-1.44.tar.gz",
+      "gost12": "7afb5c8a9e48d9d37b0302bf2593d2d42287dbdfabf611d972975de6c2b1b631",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "RRD-Simple-1.44.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/N/NI/NICOLAW/RRD-Simple-1.44.tar.gz",
+      "sha256": "6ddda37bc49adeeb2ccc89d0ef320ea2f3287799fa4186ba9a54d2124efb473f",
+      "size": 303444,
+      "token": "https://cpan.metacpan.org/authors/id/N/NI/NICOLAW/RRD-Simple-1.44.tar.gz",
+      "wanted": "RRD-Simple-1.44.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-RRD-Simple",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.44-1",
+    "name": "perl-RRD-Simple",
+    "release": "1",
+    "version": "1.44"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-RRD-Simple.spec",
+    "gost12": "bf9fc489a297f2a811373f2df443889989b69450ac2ae0fb0554c54822344f7d",
+    "preprocessed_sha256": "d93ae3a306dbf00fd4630259e537772914108f44ba42fd866ee25a35c5198d1c",
+    "sha256": "f61f12714da3e09c301705f7a0ab113c4438bfeaa24a01d51c4093ee84cd89d7"
+  }
+}

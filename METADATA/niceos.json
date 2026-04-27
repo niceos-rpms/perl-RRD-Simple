@@ -1,0 +1,117 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-rrd-simple:perl-rrd-simple:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Data::Dumper)",
+      "perl(Exporter)",
+      "perl(File::Basename)",
+      "perl(File::Copy)",
+      "perl(File::Spec)",
+      "perl(File::Temp)",
+      "perl(Module::Build)",
+      "perl(POSIX)",
+      "perl(RRDs)",
+      "perl(Test::More)",
+      "perl(lib)"
+    ],
+    "Requires": [
+      "perl(Data::Dumper)",
+      "perl(File::Copy)",
+      "perl(File::Temp)",
+      "perl(RRDs)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-RRD-Simple@1.44-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2d3d1979c17b7b795bbfeaa24a2d8a495245a16d18c10b776669fc1b2ea22d5c",
+  "metadata_format": 2,
+  "package_dir": "perl-RRD-Simple",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-RRD-Simple.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "RRD-Simple-1.44.tar.gz",
+        "gost12": "7afb5c8a9e48d9d37b0302bf2593d2d42287dbdfabf611d972975de6c2b1b631",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "RRD-Simple-1.44.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/N/NI/NICOLAW/RRD-Simple-1.44.tar.gz",
+        "sha256": "6ddda37bc49adeeb2ccc89d0ef320ea2f3287799fa4186ba9a54d2124efb473f",
+        "size": 303444,
+        "token": "https://cpan.metacpan.org/authors/id/N/NI/NICOLAW/RRD-Simple-1.44.tar.gz",
+        "wanted": "RRD-Simple-1.44.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.44-1",
+    "gost12": "bf9fc489a297f2a811373f2df443889989b69450ac2ae0fb0554c54822344f7d",
+    "license": "Apache-2.0",
+    "name_tag": "perl-RRD-Simple",
+    "preprocessed_sha256": "d93ae3a306dbf00fd4630259e537772914108f44ba42fd866ee25a35c5198d1c",
+    "release": "1",
+    "sha256": "f61f12714da3e09c301705f7a0ab113c4438bfeaa24a01d51c4093ee84cd89d7",
+    "summary": "Simple interface to create and store data in RRD files",
+    "url": "https://metacpan.org/release/RRD-Simple",
+    "version": "1.44"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

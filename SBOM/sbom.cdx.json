@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/RRD-Simple"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "perl-RRD-Simple",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-RRD-Simple"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.44-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f61f12714da3e09c301705f7a0ab113c4438bfeaa24a01d51c4093ee84cd89d7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2d3d1979c17b7b795bbfeaa24a2d8a495245a16d18c10b776669fc1b2ea22d5c"
+        }
+      ],
+      "purl": "pkg:rpm/perl-RRD-Simple@1.44-1",
+      "type": "library",
+      "version": "1.44-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6ddda37bc49adeeb2ccc89d0ef320ea2f3287799fa4186ba9a54d2124efb473f"
+        }
+      ],
+      "name": "RRD-Simple-1.44.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/N/NI/NICOLAW/RRD-Simple-1.44.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "RRD-Simple-1.44.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/RRD-Simple"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "perl-RRD-Simple",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-RRD-Simple"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.44-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f61f12714da3e09c301705f7a0ab113c4438bfeaa24a01d51c4093ee84cd89d7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "2d3d1979c17b7b795bbfeaa24a2d8a495245a16d18c10b776669fc1b2ea22d5c"
+        }
+      ],
+      "purl": "pkg:rpm/perl-RRD-Simple@1.44-1",
+      "type": "library",
+      "version": "1.44-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
